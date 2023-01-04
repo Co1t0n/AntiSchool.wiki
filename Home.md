@@ -109,17 +109,6 @@ this is a lightweight bookmaarklet made by FogNetwork
 
 
 
-- LTBEEF
-- Ingot
-- Swamp Launcher
-
-### Blocksi
-
-- Chaos
-- Alphabetic
-- LTBEEF
-- Ingot
-- Swamp Launcher
 
 ## Useful Resource
 [LTBEEF Github Page](https://github.com/3kh0/ext-remover) (Source code for LTBEEF. Contains a funny message for sysadmins.)  
