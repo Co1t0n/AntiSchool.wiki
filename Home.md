@@ -1,19 +1,18 @@
-# Antischool
+# AntiSchool
 Please star this repo if you found any of these useful! We'll be adding more soon so start watching...
-### iframe popup
-a cool thing to help end internet censorship using iframes, can stop the schoolspyware from focusing you onto taps (hapara) replace (LINK HERE) with https:?/
+### iFrame Popup
+A cool thing to help end internet censorship using iFrames, can stop the your school's spyware from focusing you onto tabs. Replace [LINK HERE] with a link to a website of your choice, must start with "https://" or "http://" though.
 ```js
 javascript:var frame = document.createElement('iframe'); frame.src="[LINK HERE]"; frame.style.position="fixed"; frame.style.top="0%"; frame.style.right="0%";frame.style.height="100%";frame.style.width="100%"; frame.style.zIndex="100000"; document.body.appendChild(frame);
 ```
-### about:blank clone
-clones the ccurrent tab into about:blank
+### About:Blank Embedder
+Opens a new "about:blank" page and will embed the page you were at in it.
 ```js
 javascript:(function(){var i, nd; function copyChildren(a,b){var i, nn; for(i=0;i<a.childNodes.length;++i) { nn = a.childNodes[i].cloneNode(true); if(nd.importNode) nn = nd.importNode(nn, true); b.appendChild(nn); } } nd=window.open().document; nd.open(); nd.close(); /*140681*/ copyChildren(document.getElementsByTagName("head")[0], nd.getElementsByTagName("head")[0]); copyChildren(document.body, nd.body);})();
 ```
 
-
 ### Tab Cloaker
-Replace [link here] with your link, made by me
+Replace [link here] with your link, made by Co1t0n!
 ```js
 javascript:(function()%7B(function() %7B%0A    document.title %3D "Dashboard"%3B%0A    var link %3D document.querySelector("link%5Brel*%3D%27icon%27%5D") %7C%7C document.createElement(%27link%27)%3B%0A    link.type %3D %27image%2Fx-icon%27%3B%0A    link.rel %3D %27shortcut icon%27%3B%0A    link.href %3D %27https%3A%2F%2Faasd.instructure.com%2Ffavicon.ico%27%3B%0A    document.getElementsByTagName(%27head%27)%5B0%5D.appendChild(link)%3B%0A    alert(%27tab hidden! %27)%0A%7D)()%3B%7D)()%3B
 ```
