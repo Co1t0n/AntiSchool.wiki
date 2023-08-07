@@ -12,11 +12,11 @@ javascript:(function(){var i, nd; function copyChildren(a,b){var i, nn; for(i=0;
 ```
 
 ### Tab Cloaker
-Replace [link here] with your link, made by Co1t0n!
+Cloaks the current tab as the Canvas dashboard, made by Co1t0n! You can always change it to whatever you want to cloak it with.
 ```js
 javascript:(function()%7B(function() %7B%0A    document.title %3D "Dashboard"%3B%0A    var link %3D document.querySelector("link%5Brel*%3D%27icon%27%5D") %7C%7C document.createElement(%27link%27)%3B%0A    link.type %3D %27image%2Fx-icon%27%3B%0A    link.rel %3D %27shortcut icon%27%3B%0A    link.href %3D %27https%3A%2F%2Faasd.instructure.com%2Ffavicon.ico%27%3B%0A    document.getElementsByTagName(%27head%27)%5B0%5D.appendChild(link)%3B%0A    alert(%27tab hidden! %27)%0A%7D)()%3B%7D)()%3B
 ```
-this one cloaks as Canvas but you can always change it
+
 ### About:blank cloaker
  ```js
  javascript:(function(){let url = prompt("about:blank spoofer | what website do you want to spoof");win = window.open();win.document.body.style.margin = '0';win.document.body.style.height = '100vh';var iframe = win.document.createElement('iframe');iframe.style.border = 'none';iframe.style.width = '100%';iframe.style.height = '100%';iframe.style.margin = '0';iframe.src = url;win.document.body.appendChild(iframe);})();
